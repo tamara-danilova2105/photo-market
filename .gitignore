@@ -9,6 +9,7 @@ node_modules/
 .next/
 out/
 *.tsbuildinfo
+/apps/frontend/next-env.d.ts
 
 # Python
 .venv/
